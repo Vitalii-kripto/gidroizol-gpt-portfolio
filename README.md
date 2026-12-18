@@ -30,3 +30,6 @@ flowchart TD
 
 ## English
 A corporate knowledge assistant using retrieval-augmented generation: document ingestion, chunking, vector retrieval, relevance selection, context-based generation and a Telegram interface. Built around Python, LangChain, FAISS and LLM APIs. This documentation-only showcase excludes private source code and knowledge-base content.
+
+## Demonstration / Демонстрация
+[Example query, evidence and expected answer (synthetic)](DEMO.md)
